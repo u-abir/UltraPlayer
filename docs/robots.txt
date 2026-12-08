@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://u-abir.github.io/UltraPlayer/sitemap.xml
