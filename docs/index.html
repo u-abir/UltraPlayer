@@ -124,7 +124,7 @@
     <h1>UltraPlayer</h1>
     <p class="lead">A free, clean video player for Android. Full HD playback, background play, picture-in-picture, downloads and a liquid glass design.</p>
     <div class="buttons">
-      <a class="btn primary" id="downloadBtn" href="#download">⬇ Download APK</a>
+      <a href="https://github.com/u-abir/UltraPlayer/releases/download/v1.0.0/UltraPlayer.apk" class="btn primary" id="downloadBtn" download>⬇ Download Latest APK</a>
       <a class="btn" id="githubBtn" href="#">View on GitHub</a>
     </div>
     <div class="stats">
@@ -154,7 +154,7 @@
   <section id="download">
     <h2>Download</h2>
     <div class="card download-box">
-      <a class="btn primary" id="downloadBtn2" href="#">⬇ Download UltraPlayer APK</a>
+      <a href="https://github.com/u-abir/UltraPlayer/releases/download/v1.0.0/UltraPlayer.apk" class="btn primary" id="downloadBtn2" download>⬇ Download Latest APK</a>
       <div class="meta">
         <span>Version <b id="version">…</b></span>
         <span>Size <b id="size">…</b></span>
@@ -200,7 +200,7 @@
 <script>
   // ====== EDIT ONLY THIS BLOCK ======
   const CONFIG = {
-    owner: "YOUR-GITHUB-USERNAME",     // your GitHub username
+    owner: "u-abir",                     // your GitHub username
     repo: "UltraPlayer",               // the repository name
     apkName: "UltraPlayer.apk",        // the APK file name in every release
     email: "0abirbillah@gmail.com",
@@ -209,12 +209,10 @@
   // ==================================
 
   const repoUrl = `https://github.com/${CONFIG.owner}/${CONFIG.repo}`;
-  const downloadUrl = `${repoUrl}/releases/latest/download/${CONFIG.apkName}`;
+  const downloadUrl = "https://github.com/u-abir/UltraPlayer/releases/download/v1.0.0/UltraPlayer.apk";
   const $ = (id) => document.getElementById(id);
 
   // Links
-  $("downloadBtn").href = downloadUrl;
-  $("downloadBtn2").href = downloadUrl;
   $("githubBtn").href = repoUrl;
   $("issuesLink").href = `${repoUrl}/issues`;
   $("releasesLink").href = `${repoUrl}/releases`;
